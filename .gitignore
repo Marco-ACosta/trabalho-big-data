@@ -1,0 +1,4 @@
+.venv
+tmp
+spark-warehouse
+.ipynb_checkpoints
